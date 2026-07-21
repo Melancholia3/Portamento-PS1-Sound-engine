@@ -1,0 +1,31 @@
+# Build artifacts
+/build/
+/cmake-build-*/
+*.exe
+*.elf
+*.map
+*.o
+*.obj
+
+# Generated output (samples, .fmim, headers)
+/output/
+
+# IDE
+/.vscode/
+/.idea/
+*.user
+/.sentry-native/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Nugget functions
+include/spu.h
+include/hwregs.h
+include/counters.h
